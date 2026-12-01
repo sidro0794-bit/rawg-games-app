@@ -6,7 +6,7 @@ export default function Footer() {
         <p>
           Datos e imágenes de{' '}
           <a href="https://rawg.io" target="_blank" rel="noopener noreferrer">RAWG</a>
-          {' '}· Proyecto educativo con React, Vite y Vercel
+          {' '}· Proyecto de clase hecho con React y Vite, publicado en Vercel
         </p>
       </div>
     </footer>

@@ -73,7 +73,8 @@ if (key.length < 8) {
 for (const file of files) {
   if (file === '.env.example' || file.startsWith('scripts/audit-secrets')) continue;
   const text = read(file);
-  if (/^\s*RAWG_API_KEY\s*=\s*\S+/m.test(text)) fail(`${file} asigna un valor a RAWG_API_KEY`);
+  // [ \t] y no \s: \s también casa con el salto de línea y daría falsos positivos.
+  if (/^[ \t]*RAWG_API_KEY[ \t]*=[ \t]*\S+/m.test(text)) fail(`${file} asigna un valor a RAWG_API_KEY`);
   if (/VITE_RAWG/.test(text) && !file.endsWith('.md')) fail(`${file} usa VITE_RAWG*: Vite metería la clave en el navegador`);
 }
 if (/^RAWG_API_KEY=\S/m.test(read('.env.example'))) fail('.env.example debe tener RAWG_API_KEY vacía');
