@@ -6,7 +6,7 @@ Este documento cuenta cómo se hizo la Fase 1 del proyecto: obtener la clave, ex
 
 | Paso | Comando / acción | Resultado |
 | --- | --- | --- |
-| Instalar OpenSpec (ya estaba) | `npm install -g @fission-ai/openspec` | `openspec --version` → 1.29 |
+| Instalar OpenSpec (ya estaba) | `npm install -g @fission-ai/openspec` | `openspec --version` → 2.1.1 |
 | Crear la carpeta | `mkdir rawg-games-app` y `git init -b main` | Repositorio vacío en `main` |
 | Inicializar OpenSpec | `openspec init --tools claude --language es --scope project` | Carpeta `openspec/` (con `config.yaml`, `specs/`, `changes/`) y las *skills* de OpenSpec para Claude Code en `.claude/skills/` |
 | API Key de RAWG | Registro en <https://rawg.io/apidocs> → *Get API Key* | Clave personal, que **solo** se pega en `.env` y en Vercel |

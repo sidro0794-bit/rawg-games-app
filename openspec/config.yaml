@@ -1,4 +1,4 @@
-schema: spec-driven
+﻿schema: spec-driven
 
 context: |
   Language: es
@@ -8,7 +8,7 @@ context: |
   Proyecto: web-app individual de videojuegos que consume la API pública de RAWG
   (https://api.rawg.io/api). Muestra juegos populares, buscador, filtros por género
   y plataforma y ficha de detalle.
-  Stack: React 18 + Vite (frontend) y funciones serverless de Vercel en /api
+  Stack: React 19 + Vite 8 (frontend) y funciones serverless de Vercel en /api
   (Node.js) que actúan como proxy hacia RAWG. Tests con Vitest + Testing Library.
   Despliegue: Vercel conectado al repositorio de GitHub (rama main).
   Seguridad obligatoria: la RAWG_API_KEY solo existe en .env (ignorado por git) y en
