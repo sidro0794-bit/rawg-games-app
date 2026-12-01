@@ -16,10 +16,10 @@
 
 ## 3. Rama `feature/game-cards`: tarjetas modulares
 
-- [ ] 3.1 Implementar `GameCard`, `MetacriticBadge` y `PlatformList` con estilos en `src/styles/`; verificar con tests que se muestran portada, nombre, Metacritic con su color y plataformas, y los marcadores "Sin imagen" y "N/D"
-- [ ] 3.2 Implementar `GameGrid`, `Pagination`, `StatusMessage`, `Header` y `Footer` (con atribución a RAWG); verificar con tests los estados de carga, vacío y error con "Reintentar"
-- [ ] 3.3 Implementar `GameDetail`, `useGameDetail` y `useHashRoute` (`#/game/<id>`, botón Volver, enlace directo); verificar con tests que la descripción usa `description_raw` y que un `id` inválido no hace petición
-- [ ] 3.4 Añadir el test XSS (nombre `<img src=x onerror=alert(1)>` se muestra como texto) y verificar que pasa; documentar cada componente en `docs/componentes/`
+- [x] 3.1 Implementar `GameCard`, `MetacriticBadge` y `PlatformList` con estilos en `src/styles/`; verificar con tests que se muestran portada, nombre, Metacritic con su color y plataformas, y los marcadores "Sin imagen" y "N/D"
+- [x] 3.2 Implementar `GameGrid`, `Pagination`, `StatusMessage`, `Header` y `Footer` (con atribución a RAWG); verificar con tests los estados de carga, vacío y error con "Reintentar"
+- [x] 3.3 Implementar `GameDetail`, `useGameDetail` y `useHashRoute` (`#/game/<id>`, botón Volver, enlace directo); verificar con tests que la descripción usa `description_raw` y que un `id` inválido no hace petición
+- [x] 3.4 Añadir el test XSS (nombre `<img src=x onerror=alert(1)>` se muestra como texto) y verificar que pasa; documentar cada componente en `docs/componentes/`
 
 ## 4. Rama `feature/search-filters`: buscador y filtros
 
