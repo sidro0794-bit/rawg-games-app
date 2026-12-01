@@ -29,8 +29,8 @@
 
 ## 5. Auditoría, despliegue y verificación final (rama `main`)
 
-- [ ] 5.1 Tarea de Seguridad 3: crear `scripts/audit-secrets.mjs` (busca el valor real de la clave y los métodos HTML prohibidos en los ficheros versionados y en `dist/`), ejecutarlo junto a `npm audit` antes de cada fusión a `main` y verificar que ambos terminan sin hallazgos
-- [ ] 5.2 Añadir `vercel.json` con las cabeceras de seguridad (CSP, nosniff, Referrer-Policy, frame-ancestors) y verificar con `npm run build && npm run preview` que la web carga sin errores de CSP en consola
+- [x] 5.1 Tarea de Seguridad 3: crear `scripts/audit-secrets.mjs` (busca el valor real de la clave y los métodos HTML prohibidos en los ficheros versionados y en `dist/`), ejecutarlo junto a `npm audit` antes de cada fusión a `main` y verificar que ambos terminan sin hallazgos
+- [x] 5.2 Añadir `vercel.json` con las cabeceras de seguridad (CSP, nosniff, Referrer-Policy, frame-ancestors) y verificar con `npm run build && npm run preview` que la web carga sin errores de CSP en consola
 - [ ] 5.3 Configurar `RAWG_API_KEY` en Vercel (Production y Preview), conectar el repositorio para despliegue continuo desde `main` y verificar que la URL pública carga juegos
 - [ ] 5.4 Verificar en producción con F12 → Network que solo hay peticiones a `/api/...` y a `media.rawg.io`, que ninguna contiene la clave y que las cabeceras de seguridad están presentes; documentarlo en `docs/fase-3-despliegue.md`
 - [ ] 5.5 Completar el README con la tabla comparativa de hosting, la elección justificada y las respuestas del informe; verificar que todos los enlaces del README funcionan

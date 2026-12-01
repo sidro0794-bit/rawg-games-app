@@ -3,7 +3,7 @@
 //
 // Flujo: navegador -> http://localhost:5173/api/games -> este middleware
 //        -> import de api/games.js -> GET(Request) -> Response -> navegador
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import { resolve } from 'node:path';
 import { pathToFileURL } from 'node:url';
 
@@ -61,6 +61,14 @@ function createMiddleware(root, loadModule) {
   };
 }
 
+/** Cabeceras globales ("source": "/(.*)") definidas en vercel.json. */
+function readVercelHeaders(root) {
+  const file = resolve(root, 'vercel.json');
+  if (!existsSync(file)) return [];
+  const config = JSON.parse(readFileSync(file, 'utf8'));
+  return (config.headers ?? []).filter((rule) => rule.source === '/(.*)').flatMap((rule) => rule.headers);
+}
+
 export function apiDevPlugin() {
   let root = process.cwd();
   return {
@@ -72,8 +80,15 @@ export function apiDevPlugin() {
     configureServer(server) {
       server.middlewares.use(createMiddleware(root, (file) => server.ssrLoadModule(file)));
     },
-    // npm run preview: se importan los ficheros tal cual con Node.
+    // npm run preview: se importan los ficheros tal cual con Node y, además, se
+    // aplican las mismas cabeceras de seguridad que vercel.json (para probar la CSP
+    // en local antes de desplegar).
     configurePreviewServer(server) {
+      const headers = readVercelHeaders(root);
+      server.middlewares.use((req, res, next) => {
+        for (const { key, value } of headers) res.setHeader(key, value);
+        next();
+      });
       server.middlewares.use(createMiddleware(root, (file) => import(pathToFileURL(file).href)));
     },
   };
