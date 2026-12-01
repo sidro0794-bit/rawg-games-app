@@ -10,7 +10,7 @@
 
 - [x] 2.1 Implementar `api/_lib/` (lectura de `RAWG_API_KEY`, validación de parámetros, `fetch` con timeout, traducción de errores, recorte de campos); verificar con tests unitarios de validación y de cada error (sin clave → 500, 401 → 502, 404 → 404, 429 → 429, timeout → 504)
 - [x] 2.2 Tarea de Seguridad 2: implementar `api/games.js`, `api/game.js`, `api/genres.js` y `api/platforms.js` leyendo la clave solo del entorno y manejando 401 y 429; verificar con tests que la respuesta nunca contiene la clave y que los parámetros no permitidos (`key`) se descartan
-- [ ] 2.3 Añadir el plugin de desarrollo de Vite que sirve `/api` en local leyendo `.env`; verificar con `npm run dev` que `/api/games?page=2` devuelve juegos reales y que la petición del navegador no lleva la clave
+- [x] 2.3 Añadir el plugin de desarrollo de Vite que sirve `/api` en local leyendo `.env`; verificar con `npm run dev` que `/api/games?page=2` devuelve juegos reales y que la petición del navegador no lleva la clave
 - [x] 2.4 Implementar `src/services/rawgClient.js` (`ApiError` con mensajes en español) y el hook `useGames` con paginación básica y `AbortController`; verificar con tests del cliente (200, 429, red caída)
 - [x] 2.5 Documentar el proxy y la gestión de secretos en `docs/` y verificar que los ejemplos de comandos funcionan tal cual
 
@@ -25,7 +25,7 @@
 
 - [x] 4.1 Implementar `SearchBar` con `useDebouncedValue` (300 ms, máximo 100 caracteres, Enter para buscar); verificar con tests que solo se busca al dejar de escribir
 - [x] 4.2 Implementar `Filters` y `useFilterOptions` (géneros y plataformas padre, botón "Limpiar filtros", desplegable desactivado si falla); verificar con tests la combinación búsqueda + género + plataforma y el texto "N resultados"
-- [ ] 4.3 Documentar el buscador y los filtros en `docs/componentes/` y verificar en el navegador la búsqueda "witcher" con un filtro activo
+- [x] 4.3 Documentar el buscador y los filtros en `docs/componentes/` y verificar en el navegador la búsqueda "witcher" con un filtro activo
 
 ## 5. Auditoría, despliegue y verificación final (rama `main`)
 
