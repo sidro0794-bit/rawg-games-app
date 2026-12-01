@@ -1,0 +1,60 @@
+/* Buscador (SearchBar) y filtros (Filters). */
+.search {
+  display: flex;
+  gap: 8px;
+  width: 100%;
+}
+
+.search__input {
+  flex: 1;
+  min-width: 0;
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
+.search__input::placeholder {
+  color: var(--muted);
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.filters__field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1 1 180px;
+}
+
+.filters__label {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+.filters__select {
+  min-height: 40px;
+  padding: 6px 10px;
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  color: var(--text);
+  font: inherit;
+}
+
+.filters__select:disabled {
+  opacity: 0.6;
+}
+
+.filters__clear {
+  flex: 0 0 auto;
+}
