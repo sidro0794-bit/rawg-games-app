@@ -1,0 +1,90 @@
+/* Ficha de detalle (GameDetail). */
+.detail {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 24px;
+}
+
+.detail__hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
+  gap: 28px;
+  width: 100%;
+}
+
+@media (max-width: 800px) {
+  .detail__hero {
+    grid-template-columns: 1fr;
+  }
+}
+
+.detail__image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-radius: var(--radius);
+  border: 1px solid var(--border);
+}
+
+.detail__summary {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.detail__title {
+  margin: 0;
+  font-size: clamp(1.6rem, 4vw, 2.4rem);
+  line-height: 1.15;
+}
+
+.detail__title:focus {
+  outline: none;
+}
+
+.detail__badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.rating {
+  color: var(--yellow);
+  font-weight: 700;
+}
+
+.detail__facts {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  width: 100%;
+}
+
+.detail__fact {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 8px;
+}
+
+.detail__fact dt {
+  color: var(--muted);
+}
+
+.detail__fact dd {
+  margin: 0;
+}
+
+.detail__description {
+  max-width: 75ch;
+}
+
+.detail__description h2 {
+  margin-top: 0;
+}
+
+.detail__description p {
+  color: #cfd2de;
+}
