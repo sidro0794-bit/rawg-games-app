@@ -9,11 +9,11 @@ Proyecto individual hecho con el flujo **OpenSpec** (SDD + ODD), con la segurida
 | 🌐 **Aplicación en producción** | **<https://rawg-games-app-gray.vercel.app>** |
 | 📦 Repositorio | <https://github.com/sidro0794-bit/rawg-games-app> |
 | 📋 Tablero Kanban (GitHub Project) | <https://github.com/users/sidro0794-bit/projects/1/views/2> |
-| 🔀 Pull Requests de las ramas `feature/...` | [#6 api-security](https://github.com/sidro0794-bit/rawg-games-app/pull/6) · [#7 game-cards](https://github.com/sidro0794-bit/rawg-games-app/pull/7) · [#8 search-filters](https://github.com/sidro0794-bit/rawg-games-app/pull/8) |
+| 🔀 Pull Requests de las ramas `feature/...` | [#6 api-security](https://github.com/sidro0794-bit/rawg-games-app/pull/6) · [#7 game-cards](https://github.com/sidro0794-bit/rawg-games-app/pull/7) · [#8 search-filters](https://github.com/sidro0794-bit/rawg-games-app/pull/8) · [#10 pastel-redesign](https://github.com/sidro0794-bit/rawg-games-app/pull/10) |
 | 📐 Artefactos OpenSpec | [`openspec/`](openspec/): [proposal](openspec/changes/archive/2026-12-01-crear-app-rawg/proposal.md) · [specs](openspec/specs/) · [design (sección Seguridad)](openspec/changes/archive/2026-12-01-crear-app-rawg/design.md#seguridad) · [tasks (todas `[x]`)](openspec/changes/archive/2026-12-01-crear-app-rawg/tasks.md) |
 | 🧭 Guía paso a paso y clic a clic | [`pasos.md`](pasos.md) |
 
-![Listado de juegos populares en producción](docs/capturas/01-produccion-listado.jpg)
+![Cuadrícula de juegos populares en vista de escritorio](docs/capturas/07-cuadricula-escritorio.jpg)
 
 ---
 
@@ -40,6 +40,9 @@ Proyecto individual hecho con el flujo **OpenSpec** (SDD + ODD), con la segurida
 - **Ficha de detalle** (`#/game/<id>`): descripción, fecha, Metacritic, valoración, géneros, plataformas, desarrolladores, editores, ESRB, duración y web oficial. Se puede compartir el enlace directo.
 - **Errores comprensibles** en español (límite de peticiones, sin conexión, juego no encontrado) con botón *Reintentar*.
 - Accesible con teclado y lector de pantalla, y adaptada a móvil.
+- Diseño propio en **tonos pastel** sobre fondo crema: tarjetas tipo pegatina con sombra de color, titulares serif y logotipo de cartucho en SVG (explicado en [docs/componentes/estilos.md](docs/componentes/estilos.md)).
+
+![Cabecera con buscador y filtros](docs/capturas/00-produccion-cabecera.jpg)
 
 | Búsqueda + filtros | Ficha de detalle |
 | --- | --- |
@@ -144,7 +147,7 @@ Más detalle: [docs/fase-1-exploracion-y-propuesta.md](docs/fase-1-exploracion-y
 ## 6. Fase 2 · Desarrollo por ramas y Kanban
 
 - **Tablero** [GitHub Project](https://github.com/users/sidro0794-bit/projects/1/views/2) con las columnas `To Do`, `In Progress`, `Review / Testing` y `Done`, y una tarjeta (issue) por módulo.
-- **Ramas** `feature/api-security` → `feature/game-cards` → `feature/search-filters`. Cada una con commits por tarea, un Pull Request con su lista de verificación, `npm run check` comentado en el PR y fusión con *merge commit* a `main`.
+- **Ramas** `feature/api-security` → `feature/game-cards` → `feature/search-filters` y, al final, `feature/pastel-redesign` para el rediseño visual. Cada una con commits por tarea, un Pull Request con su lista de verificación, `npm run check` comentado en el PR y fusión con *merge commit* a `main`.
 
 ![Tablero Kanban](docs/capturas/06-tablero-kanban.jpg)
 

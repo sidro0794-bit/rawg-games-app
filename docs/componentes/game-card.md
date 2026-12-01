@@ -1,6 +1,6 @@
 # GameCard, MetacriticBadge y PlatformList
 
-Rama: `feature/game-cards` · Spec: [`game-catalog`](../../openspec/changes/crear-app-rawg/specs/game-catalog/spec.md) → *Tarjeta de juego*
+Rama: `feature/game-cards` · Spec: [`game-catalog`](../../openspec/changes/archive/2026-12-01-crear-app-rawg/specs/game-catalog/spec.md) → *Tarjeta de juego*
 
 ## `GameCard.jsx`
 

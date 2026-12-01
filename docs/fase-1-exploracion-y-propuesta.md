@@ -49,10 +49,10 @@ Con `openspec new change crear-app-rawg` se creó el cambio y se generaron, en o
 
 | Artefacto | Fichero | Qué contiene |
 | --- | --- | --- |
-| proposal | [`proposal.md`](../openspec/changes/crear-app-rawg/proposal.md) | Por qué, qué cambia, capacidades e impacto |
-| specs | [`specs/*/spec.md`](../openspec/changes/crear-app-rawg/specs/) | Requisitos (SHALL/MUST) con escenarios WHEN/THEN |
-| design | [`design.md`](../openspec/changes/crear-app-rawg/design.md) | Decisiones técnicas, alternativas y sección **Seguridad** |
-| tasks | [`tasks.md`](../openspec/changes/crear-app-rawg/tasks.md) | Tareas por rama, con las 3 Tareas de Seguridad |
+| proposal | [`proposal.md`](../openspec/changes/archive/2026-12-01-crear-app-rawg/proposal.md) | Por qué, qué cambia, capacidades e impacto |
+| specs | [`specs/*/spec.md`](../openspec/changes/archive/2026-12-01-crear-app-rawg/specs/) | Requisitos (SHALL/MUST) con escenarios WHEN/THEN |
+| design | [`design.md`](../openspec/changes/archive/2026-12-01-crear-app-rawg/design.md) | Decisiones técnicas, alternativas y sección **Seguridad** |
+| tasks | [`tasks.md`](../openspec/changes/archive/2026-12-01-crear-app-rawg/tasks.md) | Tareas por rama, con las 3 Tareas de Seguridad |
 
 Capacidades (una `spec.md` por cada una):
 
@@ -100,5 +100,20 @@ git check-ignore -v .env.example # .gitignore:5:!.env.example -> excepción: sí
 git add -A
 git commit -m "chore: OpenSpec, .gitignore y .env.example (Tarea de Seguridad 1)"
 ```
+
+## 6. Cierre del ciclo (al final del proyecto)
+
+Con las 20 tareas de `tasks.md` marcadas `[x]`:
+
+```powershell
+openspec validate crear-app-rawg --strict   # Change 'crear-app-rawg' is valid
+openspec archive crear-app-rawg -y
+# Totals: + 17 requisitos · Change 'crear-app-rawg' archived as '2026-12-01-crear-app-rawg'.
+```
+
+Resultado:
+
+- [`openspec/specs/`](../openspec/specs/): especificación viva del sistema (las 5 capacidades, 17 requisitos).
+- [`openspec/changes/archive/2026-12-01-crear-app-rawg/`](../openspec/changes/archive/2026-12-01-crear-app-rawg/): el cambio completo (propuesta, specs, design con Seguridad y tasks con todo `[x]`), tal como se usó durante el desarrollo.
 
 Siguiente fase: [Fase 2 · Desarrollo por ramas](fase-2-desarrollo-por-ramas.md).

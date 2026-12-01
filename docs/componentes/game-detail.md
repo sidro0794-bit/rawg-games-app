@@ -1,6 +1,6 @@
 # Ficha de detalle: GameDetail, useGameDetail y useHashRoute
 
-Rama: `feature/game-cards` · Spec: [`game-detail`](../../openspec/changes/crear-app-rawg/specs/game-detail/spec.md)
+Rama: `feature/game-cards` · Spec: [`game-detail`](../../openspec/changes/archive/2026-12-01-crear-app-rawg/specs/game-detail/spec.md)
 
 ## `hooks/useHashRoute.js` — router mínimo
 

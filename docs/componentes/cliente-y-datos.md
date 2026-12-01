@@ -1,6 +1,6 @@
 # Cliente HTTP y carga de datos: rawgClient y useGames
 
-Rama: `feature/api-security` · Specs: [`rawg-proxy`](../../openspec/changes/crear-app-rawg/specs/rawg-proxy/spec.md), [`game-catalog`](../../openspec/changes/crear-app-rawg/specs/game-catalog/spec.md)
+Rama: `feature/api-security` · Specs: [`rawg-proxy`](../../openspec/changes/archive/2026-12-01-crear-app-rawg/specs/rawg-proxy/spec.md), [`game-catalog`](../../openspec/changes/archive/2026-12-01-crear-app-rawg/specs/game-catalog/spec.md)
 
 ## `services/rawgClient.js`
 

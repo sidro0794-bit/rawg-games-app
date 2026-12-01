@@ -1,6 +1,6 @@
 # Fase 2 · Desarrollo modular por ramas (ODD + GitHub)
 
-Cómo se organizó el trabajo en ramas `feature/...`, Pull Requests y un tablero Kanban, aplicando las tareas de [`tasks.md`](../openspec/changes/crear-app-rawg/tasks.md) de una en una.
+Cómo se organizó el trabajo en ramas `feature/...`, Pull Requests y un tablero Kanban, aplicando las tareas de [`tasks.md`](../openspec/changes/archive/2026-12-01-crear-app-rawg/tasks.md) de una en una.
 
 ## 1. Repositorio y tablero
 
@@ -48,6 +48,7 @@ To Do ──(git switch -c feature/x)──▶ In Progress ──(push + PR)─�
 | `feature/game-cards` | [#7](https://github.com/sidro0794-bit/rawg-games-app/pull/7) | 3.1 – 3.4 | tarjetas, listado, ficha, router por hash, test XSS, docs de componentes |
 | `feature/search-filters` | [#8](https://github.com/sidro0794-bit/rawg-games-app/pull/8) | 4.1 – 4.3 | buscador con *debounce*, filtros, integración en `App` |
 | `main` | — | 5.1 – 5.5 | `vercel.json`, despliegue y README |
+| `feature/pastel-redesign` | [#10](https://github.com/sidro0794-bit/rawg-games-app/pull/10) | issue #9 | rediseño en tonos pastel (solo CSS, cabecera y textos); Vercel creó una *preview* del PR antes de fusionar |
 
 > `feature/game-cards` salió de `feature/api-security`, porque necesitaba `useGames`, y `feature/search-filters` salió de `feature/game-cards`. Se fusionaron en orden (#6 → #7 → #8) y, antes de cada fusión, se trajo `main` a la rama. Así cada PR acabó mostrando solo sus cambios y ninguna fusión tuvo conflictos.
 

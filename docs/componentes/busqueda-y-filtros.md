@@ -1,6 +1,6 @@
 # Búsqueda y filtros: SearchBar, Filters, useDebouncedValue y useFilterOptions
 
-Rama: `feature/search-filters` · Spec: [`game-search`](../../openspec/changes/crear-app-rawg/specs/game-search/spec.md)
+Rama: `feature/search-filters` · Spec: [`game-search`](../../openspec/changes/archive/2026-12-01-crear-app-rawg/specs/game-search/spec.md)
 
 ## `hooks/useDebouncedValue.js`
 

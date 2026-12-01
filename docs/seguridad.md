@@ -1,6 +1,6 @@
 # Seguridad del proyecto
 
-Resumen de **todas** las medidas de seguridad, dónde están en el código y cómo se comprueban. Los requisitos salen de [`specs/rawg-proxy`](../openspec/changes/crear-app-rawg/specs/rawg-proxy/spec.md), [`specs/safe-rendering`](../openspec/changes/crear-app-rawg/specs/safe-rendering/spec.md) y de la sección *Seguridad* de [`design.md`](../openspec/changes/crear-app-rawg/design.md).
+Resumen de **todas** las medidas de seguridad, dónde están en el código y cómo se comprueban. Los requisitos salen de [`specs/rawg-proxy`](../openspec/changes/archive/2026-12-01-crear-app-rawg/specs/rawg-proxy/spec.md), [`specs/safe-rendering`](../openspec/changes/archive/2026-12-01-crear-app-rawg/specs/safe-rendering/spec.md) y de la sección *Seguridad* de [`design.md`](../openspec/changes/archive/2026-12-01-crear-app-rawg/design.md).
 
 ## 1. Gestión de secretos (`.env`, `.gitignore`, `.env.example`)
 

@@ -14,7 +14,7 @@ Nuestro proyecto **no es un sitio estático puro**. Tiene un frontend compilado 
 
 ## Decisión: Vercel
 
-Encaja con lo que dice [`design.md`](../openspec/changes/crear-app-rawg/design.md) (Decisión 1):
+Encaja con lo que dice [`design.md`](../openspec/changes/archive/2026-12-01-crear-app-rawg/design.md) (Decisión 1):
 
 1. **Proxy sin servidor que mantener.** Vercel convierte cada `api/*.js` en una función. El fichero `api/_lib/` no se publica porque empieza por `_`.
 2. **Variables de entorno cifradas** por entorno (*Production*, *Preview*, *Development*). La clave nunca toca el repositorio.

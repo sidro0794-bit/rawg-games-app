@@ -31,6 +31,7 @@ Plataforma elegida: **Vercel** (justificación en [comparativa-hosting.md](compa
 | --- | --- |
 | Abrir la URL | 20 juegos populares con portada, Metacritic y plataformas |
 | "witcher" + RPG + PC | `/api/games?page=1&search=witcher&genres=5&platforms=1` → **18 resultados** |
+| Rediseño pastel (PR #10) | Desplegado solo al fusionar en `main`; antes, Vercel creó una *preview* del PR (check "Vercel – Deployment has completed") |
 | Ficha `#/game/3328` | *The Witcher 3: Wild Hunt* completa |
 | Consola del navegador | Sin errores ni avisos de CSP |
 

@@ -1,6 +1,6 @@
 # Listado: GameGrid, Pagination, StatusMessage, Header y Footer
 
-Rama: `feature/game-cards` · Spec: [`game-catalog`](../../openspec/changes/crear-app-rawg/specs/game-catalog/spec.md)
+Rama: `feature/game-cards` · Spec: [`game-catalog`](../../openspec/changes/archive/2026-12-01-crear-app-rawg/specs/game-catalog/spec.md)
 
 ## `GameGrid.jsx`
 
