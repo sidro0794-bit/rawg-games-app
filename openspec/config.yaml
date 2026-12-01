@@ -1,0 +1,25 @@
+schema: spec-driven
+
+context: |
+  Language: es
+  All artifacts must be written in es.
+  Keep OpenSpec structural headings and SHALL/MUST keywords in English.
+
+  Proyecto: web-app individual de videojuegos que consume la API pública de RAWG
+  (https://api.rawg.io/api). Muestra juegos populares, buscador, filtros por género
+  y plataforma y ficha de detalle.
+  Stack: React 18 + Vite (frontend) y funciones serverless de Vercel en /api
+  (Node.js) que actúan como proxy hacia RAWG. Tests con Vitest + Testing Library.
+  Despliegue: Vercel conectado al repositorio de GitHub (rama main).
+  Seguridad obligatoria: la RAWG_API_KEY solo existe en .env (ignorado por git) y en
+  las variables de entorno de Vercel; nunca en el código ni en el bundle del navegador.
+  Prohibido innerHTML/dangerouslySetInnerHTML con datos de la API.
+  Flujo de trabajo: ramas feature/api-security, feature/game-cards y
+  feature/search-filters, fusionadas a main con merge --no-ff.
+
+rules:
+  design:
+    - Incluir siempre una sección "Seguridad" con decisiones sobre secretos, XSS y arquitectura
+  tasks:
+    - Agrupar las tareas por rama feature/...
+    - Las tareas de seguridad se marcan como "Tarea de Seguridad N"

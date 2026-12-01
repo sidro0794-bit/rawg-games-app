@@ -1,0 +1,22 @@
+# --- Secretos (Tarea de Seguridad 1) ---
+# La clave de RAWG solo vive en .env (local) y en las variables de entorno de Vercel.
+.env
+.env.*
+!.env.example
+.vercel
+
+# --- Dependencias y compilados ---
+node_modules/
+dist/
+coverage/
+
+# --- Logs y sistema ---
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# --- Editor ---
+.vscode/*
+!.vscode/extensions.json
+.idea/
