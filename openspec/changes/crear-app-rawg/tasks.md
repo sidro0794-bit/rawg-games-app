@@ -23,8 +23,8 @@
 
 ## 4. Rama `feature/search-filters`: buscador y filtros
 
-- [ ] 4.1 Implementar `SearchBar` con `useDebouncedValue` (300 ms, máximo 100 caracteres, Enter para buscar); verificar con tests que solo se busca al dejar de escribir
-- [ ] 4.2 Implementar `Filters` y `useFilterOptions` (géneros y plataformas padre, botón "Limpiar filtros", desplegable desactivado si falla); verificar con tests la combinación búsqueda + género + plataforma y el texto "N resultados"
+- [x] 4.1 Implementar `SearchBar` con `useDebouncedValue` (300 ms, máximo 100 caracteres, Enter para buscar); verificar con tests que solo se busca al dejar de escribir
+- [x] 4.2 Implementar `Filters` y `useFilterOptions` (géneros y plataformas padre, botón "Limpiar filtros", desplegable desactivado si falla); verificar con tests la combinación búsqueda + género + plataforma y el texto "N resultados"
 - [ ] 4.3 Documentar el buscador y los filtros en `docs/componentes/` y verificar en el navegador la búsqueda "witcher" con un filtro activo
 
 ## 5. Auditoría, despliegue y verificación final (rama `main`)
